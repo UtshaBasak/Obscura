@@ -84,7 +84,7 @@ def repeated_group_folds(groups, n_folds=5, n_repeats=3, seed=0):
             assign[s] = f
             fold_rows[f] += sizes[s]
         fid = np.array([assign[g] for g in groups])
-        out.append([(np.where(fid != f)[0], np.where(fid == f)[0]) for f in range(n_folds)])
+        out.append([(np.flatnonzero(fid != f), np.flatnonzero(fid == f)) for f in range(n_folds)])
     return out
 
 

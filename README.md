@@ -214,8 +214,8 @@ the public pretrained weights.
   splits is about 0.015 for the fire target.
 - Blend components were chosen on the same folds that score them, so the cross-validation numbers
   are slightly optimistic.
-- The tests cover features, splitting and blending on synthetic data. The GPU models and the whole
-  pipeline are not run in continuous integration.
+- The tests run the pipeline without the neural networks on small synthetic data. The GPU models are
+  not run in continuous integration.
 - The score needed for a cash prize (0.80) was not reached.
 
 ## Development
