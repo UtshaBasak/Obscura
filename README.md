@@ -6,7 +6,8 @@
 [![Lint](https://github.com/UtshaBasak/Obscura/actions/workflows/lint.yml/badge.svg)](https://github.com/UtshaBasak/Obscura/actions/workflows/lint.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/UtshaBasak/Obscura/badge)](https://scorecard.dev/viewer/?uri=github.com/UtshaBasak/Obscura)
 [![Secret scanning: gitleaks](https://img.shields.io/badge/secrets-gitleaks-blue?logo=git)](https://github.com/gitleaks/gitleaks)
-[![Dependabot](https://img.shields.io/badge/dependabot-configured-025E8C?logo=dependabot)](.github/dependabot.yml)
+[![Dependabot](https://img.shields.io/badge/dependabot-enabled-025E8C?logo=dependabot)](https://github.com/UtshaBasak/Obscura/blob/main/.github/dependabot.yml)
+[![Secret scanning: GitGuardian](https://img.shields.io/badge/secrets-GitGuardian-1B2A4E)](https://www.gitguardian.com/)
 
 <!-- Project -->
 [![Python 3.12 | 3.13 | 3.14](https://img.shields.io/badge/python-3.12%20%7C%203.13%20%7C%203.14-3776AB?logo=python&logoColor=white)](pyproject.toml)
@@ -25,6 +26,8 @@
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+[![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)](https://scipy.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-figures-11557C)](https://matplotlib.org/)
 
 <!-- Tooling and conventions -->
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
@@ -35,16 +38,25 @@
 [![Conventional Commits](https://img.shields.io/badge/conventional%20commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white)](https://www.conventionalcommits.org/)
 [![Keep a Changelog](https://img.shields.io/badge/changelog-keep%20a%20changelog-E05735?logo=keepachangelog&logoColor=white)](CHANGELOG.md)
 [![Contributor Covenant](https://img.shields.io/badge/contributor%20covenant-2.1-4baaaa)](CODE_OF_CONDUCT.md)
+[![Community standards: 100%](https://img.shields.io/badge/community%20standards-100%25-brightgreen?logo=github)](https://github.com/UtshaBasak/Obscura/community)
+[![Actions pinned by SHA](https://img.shields.io/badge/actions-pinned%20by%20SHA-2088FF?logo=githubactions&logoColor=white)](.github/workflows)
+[![Lock file: uv.lock](https://img.shields.io/badge/dependencies-locked-6340AC)](uv.lock)
+[![EditorConfig](https://img.shields.io/badge/EditorConfig-FEFEFE?logo=editorconfig&logoColor=black)](.editorconfig)
 
 <!-- Repository -->
 [![Last commit](https://img.shields.io/github/last-commit/UtshaBasak/Obscura)](https://github.com/UtshaBasak/Obscura/commits/main)
 [![Commit activity](https://img.shields.io/github/commit-activity/m/UtshaBasak/Obscura)](https://github.com/UtshaBasak/Obscura/graphs/commit-activity)
 [![Open issues](https://img.shields.io/github/issues/UtshaBasak/Obscura)](https://github.com/UtshaBasak/Obscura/issues)
 [![Pull requests](https://img.shields.io/github/issues-pr/UtshaBasak/Obscura)](https://github.com/UtshaBasak/Obscura/pulls)
+[![Closed pull requests](https://img.shields.io/github/issues-pr-closed/UtshaBasak/Obscura)](https://github.com/UtshaBasak/Obscura/pulls?q=is%3Apr+is%3Aclosed)
+[![Contributors](https://img.shields.io/github/contributors/UtshaBasak/Obscura)](https://github.com/UtshaBasak/Obscura/graphs/contributors)
+[![Created](https://img.shields.io/github/created-at/UtshaBasak/Obscura)](https://github.com/UtshaBasak/Obscura/commits/main)
 [![Top language](https://img.shields.io/github/languages/top/UtshaBasak/Obscura)](https://github.com/UtshaBasak/Obscura/search?l=python)
 [![Code size](https://img.shields.io/github/languages/code-size/UtshaBasak/Obscura)](https://github.com/UtshaBasak/Obscura)
 [![Repository size](https://img.shields.io/github/repo-size/UtshaBasak/Obscura)](https://github.com/UtshaBasak/Obscura)
 [![Stars](https://img.shields.io/github/stars/UtshaBasak/Obscura)](https://github.com/UtshaBasak/Obscura/stargazers)
+[![Forks](https://img.shields.io/github/forks/UtshaBasak/Obscura)](https://github.com/UtshaBasak/Obscura/forks)
+[![Watchers](https://img.shields.io/github/watchers/UtshaBasak/Obscura)](https://github.com/UtshaBasak/Obscura/watchers)
 
 **Predicts methane, NO2, CO, aerosol and fire intensity around industrial sites it has never seen,
 from one satellite image and the local weather.**

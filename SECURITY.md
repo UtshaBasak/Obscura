@@ -22,3 +22,12 @@ These are research scripts that run locally on files you provide. Things to know
 - Pretrained weights are downloaded from Hugging Face through `torchgeo`.
 - Competition data must never be committed. If you find any in this repository, report it privately
   as above.
+
+## Known advisories without a fix
+
+Checked on 2026-12-30; the code does not use the affected functions.
+
+| Package | Advisory | Why it does not apply here |
+| --- | --- | --- |
+| LightGBM | [GHSA-fhjh-xqqj-cjf5](https://osv.dev/GHSA-fhjh-xqqj-cjf5) | No saved models are loaded and no SHAP values are computed |
+| Pillow | [GHSA-rr9w-vmjp-9cg9](https://osv.dev/GHSA-rr9w-vmjp-9cg9) | `ImageMath` is never used |
