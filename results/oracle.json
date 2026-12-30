@@ -1,0 +1,33 @@
+{
+  "t_ch4": {
+    "between_site_share": 0.319,
+    "within_site_std": 0.826,
+    "within_site_r2": -0.032,
+    "floor": 0.826
+  },
+  "t_no2": {
+    "between_site_share": 0.457,
+    "within_site_std": 0.737,
+    "within_site_r2": 0.12,
+    "floor": 0.691
+  },
+  "t_co": {
+    "between_site_share": 0.343,
+    "within_site_std": 0.81,
+    "within_site_r2": -0.005,
+    "floor": 0.81
+  },
+  "t_aai": {
+    "between_site_share": 0.573,
+    "within_site_std": 0.654,
+    "within_site_r2": 0.384,
+    "floor": 0.513
+  },
+  "t_firms": {
+    "between_site_share": 0.638,
+    "within_site_std": 0.602,
+    "within_site_r2": 0.022,
+    "floor": 0.595
+  },
+  "mean_floor": 0.687
+}

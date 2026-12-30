@@ -1,0 +1,24 @@
+{
+  "source": "Kaggle leaderboard after the close, and the official starter notebook",
+  "public": {
+    "predict_zero": 1.14519,
+    "v3": 1.10213,
+    "v4": 1.10773,
+    "v5": 1.10911
+  },
+  "final_private": {
+    "score": 0.88699,
+    "rank": 8,
+    "teams": 88
+  },
+  "official_starter": {
+    "rmse": {
+      "t_ch4": 0.997,
+      "t_no2": 0.943,
+      "t_co": 0.988,
+      "t_aai": 0.614,
+      "t_firms": 0.993
+    },
+    "mcrmse": 0.907
+  }
+}
