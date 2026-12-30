@@ -1,0 +1,23 @@
+# Second CI: one Linux job. GitHub Actions stays the main one.
+version: 2.1
+
+jobs:
+  test:
+    docker:
+      - image: cimg/python:3.13@sha256:9f006263378fea9e9aca04cbcc05f343ccf589a53127e07ad40fb55e50144329
+    steps:
+      - checkout
+      - run:
+          name: Install uv
+          command: pip install --quiet --user uv==0.13.8
+      - run:
+          name: Install the dependencies
+          command: uv sync --frozen
+      - run:
+          name: Run the test suite
+          command: uv run --no-sync pytest
+
+workflows:
+  test:
+    jobs:
+      - test
