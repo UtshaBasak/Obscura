@@ -1,0 +1,103 @@
+{
+  "v3": {
+    "rmse": {
+      "t_ch4": 0.9989,
+      "t_no2": 0.9152,
+      "t_co": 0.9843,
+      "t_aai": 0.5767,
+      "t_firms": 0.8503
+    },
+    "mcrmse": 0.8651,
+    "weights": {
+      "t_ch4": {
+        "g:tab_nx_small": 0.542
+      },
+      "t_no2": {
+        "g:all_et": 0.651,
+        "m:mlp2": 0.327
+      },
+      "t_co": {
+        "g:table_small": 0.614,
+        "m:mlp2": 0.143
+      },
+      "t_aai": {
+        "g:all_big": 0.493,
+        "m:mlp2": 0.213,
+        "m:cnn18": 0.326
+      },
+      "t_firms": {
+        "g:hot_tab_big": 0.699,
+        "m:mlp2": 0.453
+      }
+    }
+  },
+  "v4": {
+    "rmse": {
+      "t_ch4": 0.9981,
+      "t_no2": 0.9109,
+      "t_co": 0.9834,
+      "t_aai": 0.5763,
+      "t_firms": 0.8393
+    },
+    "mcrmse": 0.8616,
+    "weights": {
+      "t_ch4": {
+        "m:mlp3": 0.477
+      },
+      "t_no2": {
+        "g:all_et": 0.487,
+        "m:mlp3": 0.302,
+        "g:tab_nx_ridge300": 0.241
+      },
+      "t_co": {
+        "g:table_small": 0.582,
+        "m:mlp3": 0.186
+      },
+      "t_aai": {
+        "g:all_big": 0.466,
+        "m:mlp3": 0.236,
+        "m:cnn18": 0.329
+      },
+      "t_firms": {
+        "g:hot_tab_xgb": 0.439,
+        "g:hot_tab_ridge": 0.451,
+        "m:mlp3": 0.307
+      }
+    }
+  },
+  "v5": {
+    "rmse": {
+      "t_ch4": 0.9981,
+      "t_no2": 0.9109,
+      "t_co": 0.9834,
+      "t_aai": 0.5622,
+      "t_firms": 0.8356
+    },
+    "mcrmse": 0.858,
+    "weights": {
+      "t_ch4": {
+        "m:mlp3": 0.477
+      },
+      "t_no2": {
+        "g:all_et": 0.487,
+        "m:mlp3": 0.302,
+        "g:tab_nx_ridge300": 0.241
+      },
+      "t_co": {
+        "g:table_small": 0.582,
+        "m:mlp3": 0.186
+      },
+      "t_aai": {
+        "m:mlp3": 0.213,
+        "m:cnn18": 0.074,
+        "g:emb-vits_dino-ridge30": 0.233,
+        "g:emb-vits_mae-pca16_all_big": 0.506
+      },
+      "t_firms": {
+        "g:hot_tab_ridge": 0.413,
+        "m:mlp3": 0.267,
+        "g:emb-r50_satlas-pca16_hot_tab_xgb": 0.528
+      }
+    }
+  }
+}

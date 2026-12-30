@@ -1,0 +1,24 @@
+{
+  "t_ch4": [
+    "m:mlp3"
+  ],
+  "t_no2": [
+    "g:all_et",
+    "m:mlp3",
+    "g:tab_nx_ridge300"
+  ],
+  "t_co": [
+    "g:table_small",
+    "m:mlp3"
+  ],
+  "t_aai": [
+    "g:all_big",
+    "m:mlp3",
+    "m:cnn18"
+  ],
+  "t_firms": [
+    "g:hot_tab_xgb",
+    "g:hot_tab_ridge",
+    "m:mlp3"
+  ]
+}

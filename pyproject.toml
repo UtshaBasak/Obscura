@@ -1,0 +1,54 @@
+[project]
+name = "obscura"
+version = "1.0.0"
+description = "Predict five atmospheric measurements around unseen industrial sites from Sentinel-2 images and weather."
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Utsha Basak" }]
+dependencies = [
+  "imagecodecs",
+  "lightgbm>=4.6",
+  "numpy>=2.2",
+  "pandas>=2.3",
+  "scikit-learn>=1.7",
+  "scipy>=1.15",
+  "tifffile>=2025.5",
+  "xgboost>=3.0",
+]
+
+[project.optional-dependencies]
+experiments = ["catboost>=1.2.8"]
+figures = ["matplotlib>=3.10"]
+gpu = ["timm>=1.0", "torch>=2.7", "torchgeo>=0.7"]
+
+[dependency-groups]
+dev = ["matplotlib>=3.10", "mypy", "pandas-stubs", "pre-commit", "pytest", "pytest-cov", "ruff"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["B", "C4", "E", "F", "I", "UP", "W"]
+# The scripts put their own folder on the import path before importing each other.
+ignore = ["B905", "E402"]
+
+[tool.mypy]
+files = ["src", "scripts", "tests"]
+mypy_path = "src"
+python_version = "3.12"
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+pythonpath = ["src", "scripts"]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+branch = true
+source = ["src", "scripts"]
