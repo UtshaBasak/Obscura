@@ -19,13 +19,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import ROOT, TARGETS, WORK, load  # noqa: E402
 from gbm2 import add_derived, featset, make_model  # noqa: E402
 
-SUB = pd.read_csv(os.path.join(ROOT, "sample_submission.csv"), dtype={"sample_id": str})
+
+def sample_submission():
+    return pd.read_csv(os.path.join(ROOT, "sample_submission.csv"), dtype={"sample_id": str})
 
 
 def data():
     tr, te = load()
     tr, te = add_derived(tr), add_derived(te)
-    te = te.set_index("sample_id").loc[SUB.sample_id].reset_index()
+    te = te.set_index("sample_id").loc[sample_submission().sample_id].reset_index()
     return tr, te
 
 
@@ -66,7 +68,8 @@ def comp_test(t, c):
 
 def blend(out, spec):
     tr, _ = data()
-    sub = SUB.copy()
+    ref = sample_submission()
+    sub = ref.copy()
     for t in TARGETS:
         y = tr[t].to_numpy()
         k = ~np.isnan(y)
@@ -74,8 +77,8 @@ def blend(out, spec):
         w, _ = nnls(X[k], y[k])
         sub[t] = np.round(np.stack([comp_test(t, c) for c in spec[t]], 1) @ w, 5)
         print(t, dict(zip(spec[t], np.round(w, 3).tolist())))
-    assert np.isfinite(sub[TARGETS].to_numpy()).all() and len(sub) == len(SUB)
-    assert (sub.sample_id == SUB.sample_id).all()
+    assert np.isfinite(sub[TARGETS].to_numpy()).all() and len(sub) == len(ref)
+    assert (sub.sample_id == ref.sample_id).all()
     sub.to_csv(out, index=False)
     print(sub[TARGETS].describe().loc[["mean", "std", "min", "max"]].round(3))
 
