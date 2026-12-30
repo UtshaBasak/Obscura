@@ -1,0 +1,10 @@
+{
+  "config": {
+    "default": true,
+    // Prose is wrapped at about 100 characters by hand; tables and links may be longer.
+    "MD013": false,
+    "MD024": { "siblings_only": true }
+  },
+  "gitignore": true,
+  "ignores": ["images", "work", "writeup", ".venv"]
+}
