@@ -1,0 +1,22 @@
+{
+  "t_ch4": [
+    "g:tab_nx_small"
+  ],
+  "t_no2": [
+    "g:all_et",
+    "m:mlp2"
+  ],
+  "t_co": [
+    "g:table_small",
+    "m:mlp2"
+  ],
+  "t_aai": [
+    "g:all_big",
+    "m:mlp2",
+    "m:cnn18"
+  ],
+  "t_firms": [
+    "g:hot_tab_big",
+    "m:mlp2"
+  ]
+}
