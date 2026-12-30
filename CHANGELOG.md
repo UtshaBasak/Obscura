@@ -12,3 +12,4 @@ All notable changes to this project are documented here. The format follows
 - Oracle analysis of how low the error could go.
 - Tests on synthetic data, continuous integration, linting and code scanning.
 - Community files: licence, code of conduct, contributing guide, security policy and templates.
+- More README badges and a list of known advisories in the security policy.
